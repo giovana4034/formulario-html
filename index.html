@@ -8,7 +8,7 @@
 </head>
 <body>
   <div class="form-container">
-    <h2>Cadastro</h2>
+    <h2>Cadastro!!</h2>
     <form id="myForm">
       <div class="input-group">
         <label for="nome">Nome</label>
@@ -22,6 +22,15 @@
         <label for="senha">Senha</label>
         <input type="password" id="senha" placeholder="Digite sua senha" required minlength="6">
       </div>
+      <div class= "input-group">  
+        <label for="CPF">CPF</label>
+        <input type="CPF" id="CPF" placeholder="Digite seu CPF" required minlength="11">
+      </div>
+      <div class="input-group">
+        <label for="TELEFONE">TELEFONE</label>
+        <input type="TELEFONE" id="TELEFONE" placeholder="Digite seu TELEFONE" required>
+      </div>
+
       <button type="submit">Cadastrar</button>
       <p class="message" id="successMsg">Cadastro realizado com sucesso ✅</p>
     </form>
@@ -37,6 +46,8 @@
       const nome = document.getElementById("nome").value.trim();
       const email = document.getElementById("email").value.trim();
       const senha = document.getElementById("senha").value.trim();
+      const CPF = document.getElementById("CPF").value.trim();
+
 
       if (nome === "" || email === "" || senha === "") {
         alert("Por favor, preencha todos os campos!");
@@ -47,10 +58,16 @@
         alert("A senha deve ter pelo menos 6 caracteres.");
         return;
       }
+      if (CPF.length = 11){ 
+        alert("o seu CPF deve conter 11 caractares")
+        return;
+      }
 
       successMsg.style.display = "block";
       form.reset();
-    });
+  
+  });
+
   </script>
 </body>
 </html>
